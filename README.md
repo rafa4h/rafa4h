@@ -33,17 +33,9 @@ Olá! Me chamo **Rafael**, mas por aqui sou conhecido como **margattinho**. Esto
 
 *(Substitua os exemplos abaixo pelos links dos seus repositórios conforme for criando)*
 
-- **[Nome do Projeto 1](https://github.com/SEU-USUARIO/nome-do-repo):** Breve descrição do que o projeto faz (ex: Sistema de cadastro simples feito em Python).
-- **[Nome do Projeto 2](https://github.com/SEU-USUARIO/nome-do-repo):** Breve descrição (ex: Página web responsiva criada com HTML5 e CSS3).
+- **[Nome do Projeto 1](https://rafa4h.github.io/melhores-samule-/):** trabalho de quando estava começando a aprender
+- **[Nome do Projeto 2](https://rafa4h.github.io/oultimo/):** outro mine trabalho
 
----
-
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
 
 ---
 
