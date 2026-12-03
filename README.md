@@ -33,8 +33,8 @@ Olá! Me chamo **Rafael**, mas por aqui sou conhecido como **margattinho**. Esto
 
 *(Substitua os exemplos abaixo pelos links dos seus repositórios conforme for criando)*
 
-- **[Nome do Projeto 1](https://rafa4h.github.io/melhores-samule-/):** trabalho de quando estava começando a aprender
-- **[Nome do Projeto 2](https://rafa4h.github.io/oultimo/):** outro mine trabalho
+- **[trabalho minecraft](https://rafa4h.github.io/melhores-samule-/):** trabalho de quando estava começando a aprender
+- **[futuro](https://rafa4h.github.io/oultimo/):** outro mine trabalho
 
 
 ---
